@@ -4,20 +4,22 @@ import shutil
 import requests
 from pathlib import Path
 
-OUTPUT = Path("vscord_icons")
+theme = input("theme: ")
+
+OUTPUT = Path(f"{theme}")
 
 GITHUB_API = (
     "https://api.github.com/repos/"
-    "vyfor/icons/contents/icons/minecraft/dark"
+    f"vyfor/icons/contents/icons/minecraft/{theme}"
 )
 
 RAW_BASE = (
     "https://raw.githubusercontent.com/"
-    "vyfor/icons/master/icons/minecraft/dark"
+    f"vyfor/icons/master/icons/minecraft/{theme}"
 )
 
-# VSCord 식별자
 VSCORD = {
+    # languages
     "agda", "ahk", "android", "angular", "appveyor",
     "arduino", "as", "asciidoc", "assembly", "astro",
     "astroconfig", "autoit", "babel", "bat", "bazel",
@@ -49,6 +51,9 @@ VSCORD = {
     "vercel", "verse", "vhdl", "viteconfig",
     "vitestconfig", "vue", "vueconfig", "wasm",
     "webpack", "xml", "yaml", "yarn", "zig",
+
+    # others
+    "bug", "idle", "dashboard",
 }
 
 ALIASES = {

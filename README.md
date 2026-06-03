@@ -18,17 +18,19 @@ This project repackages and adapts icons for use with VSCord.
 
 ```json
 {
-  "vscord.status.image.large.editing.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/{lang}.png",
-  "vscord.status.image.large.debugging.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/debugging.png",
-  "vscord.status.image.large.idle.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/idle.png",
-  "vscord.status.image.large.notInFile.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/dashboard.png",
-  "vscord.status.image.large.viewing.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/{lang}.png",
+  "vscord.status.image.large.editing.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/{lang}.png",
+  "vscord.status.image.large.debugging.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/bug.png",
+  "vscord.status.image.large.idle.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/idle.png",
+  "vscord.status.image.large.notInFile.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/dashboard.png",
+  "vscord.status.image.large.viewing.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/{lang}.png",
 
-  "vscord.status.image.small.debugging.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/debugging.png",
-  "vscord.status.image.small.idle.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/idle.png",
-  "vscord.status.image.small.notInFile.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/vscord_icons/idle.png"
+  "vscord.status.image.small.debugging.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/bug.png",
+  "vscord.status.image.small.idle.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/idle.png",
+  "vscord.status.image.small.notInFile.key": "https://raw.githubusercontent.com/skrewbar/vscord-mc-icons/main/accent/idle.png"
 }
 ```
+
+You can change `accent` to `dark` or `light` in the above URLs in order to change theme.
 
 ## Notes
 
